@@ -1,0 +1,11 @@
+Hey [NAME],
+
+Happy birthday! Have a wonderful time today and eat lots of cake!
+
+Lots of love,
+
+Love from,
+
+Luke
+
+P.S This is sent via a Python Program

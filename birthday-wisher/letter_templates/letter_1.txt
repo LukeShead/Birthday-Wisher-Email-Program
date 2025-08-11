@@ -1,0 +1,11 @@
+Dear [NAME],
+
+Happy birthday!
+
+All the best for the year!
+
+Love from,
+
+Luke
+
+P.S This is sent via a Python Program
